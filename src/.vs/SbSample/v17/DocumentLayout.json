@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B59CA9DC-6147-4EBF-9096-40BC48955610}|Orders.Api\\Orders.Api.csproj|c:\\users\\paco\\desktop\\kursovi\\prs\\src\\orders.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B59CA9DC-6147-4EBF-9096-40BC48955610}|Orders.Api\\Orders.Api.csproj|solutionrelative:orders.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EF491C-E6ED-451F-8993-EE5E9190B346}|Responses.Api\\Responses.Api.csproj|c:\\users\\paco\\desktop\\kursovi\\prs\\src\\responses.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F2EF491C-E6ED-451F-8993-EE5E9190B346}|Responses.Api\\Responses.Api.csproj|solutionrelative:responses.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Responses.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Responses.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Responses.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Responses.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T20:16:08.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Orders.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Orders.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Orders.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Orders.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T20:15:12.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

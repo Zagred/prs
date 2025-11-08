@@ -1,0 +1,32 @@
+Теми за Задание 3:
+
+3.1 Приложение на тема по ващ избор
+Имплементация чрез: Реализация на messaging комуникация и проверка на реализираната функционалност офлайн чрез Azure Service Bus Emulator
+Технология: .Net, Azure Service Bus, Azure Service Bus Emulator
+Цел: Процеса по създаване на няколко микроуслуги, които работят заедно
+Необходим обем от дейности:
+
+А.Организиране на Local Development
+B.Създаване на Azure response endpoint и HTTP тест
+C.Създаване и регистриране на опашка
+D.Логика за изпращане на съобщения
+E.Логика за получаване на съобщения
+F.Настройка на Authentication и Authorization Options
+G.Подкарване на Azure Service Bus Emulator
+H.Тест на/чрез Azure Service Bus Emulator
+I.Описание на предните стъпки
+
+Оценяване:
+Дейност
+Оценка
+A+I
+3
+A+B+I   или    F+I 
+4
+A+B+C+I   или   F+G+I
+5
+A+B+C+D+E+I   или   A+B+F+G+I
+6
+друго
+3-6
+

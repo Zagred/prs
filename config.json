@@ -1,0 +1,26 @@
+{
+  "UserConfig": {
+    "Namespaces": [
+      {
+        "Name": "sbemulatorns",
+        "Queues": [
+          {
+            "Name": "orders",
+            "Properties": {
+              "LockDuration": "PT30S",
+              "MaxDeliveryCount": 5
+            }
+          },
+          {
+            "Name": "orders-responses",
+            "Properties": {
+              "LockDuration": "PT30S",
+              "MaxDeliveryCount": 5
+            }
+          }
+        ]
+      }
+    ],
+    "Logging": { "Type": "File" }
+  }
+}
