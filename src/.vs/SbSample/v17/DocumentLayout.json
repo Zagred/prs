@@ -3,6 +3,17 @@
   "WorkspaceRootPath": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\paco\\AppData\\Local\\Temp\\.vsdbgsrc\\75ae471af38c9ebf639f649feb3f9873bcd2372688e77f01b1e1c33ed90f08f6\\AmqpTransportInitiator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0A42D8-DB81-4333-8FA3-84A4B21426E1}|Orders.Worker\\Orders.Worker.csproj|c:\\users\\paco\\desktop\\kursovi\\prs\\src\\orders.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0A42D8-DB81-4333-8FA3-84A4B21426E1}|Orders.Worker\\Orders.Worker.csproj|solutionrelative:orders.worker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F0A42D8-DB81-4333-8FA3-84A4B21426E1}|Orders.Worker\\Orders.Worker.csproj|c:\\users\\paco\\desktop\\kursovi\\prs\\src\\orders.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F0A42D8-DB81-4333-8FA3-84A4B21426E1}|Orders.Worker\\Orders.Worker.csproj|solutionrelative:orders.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B59CA9DC-6147-4EBF-9096-40BC48955610}|Orders.Api\\Orders.Api.csproj|c:\\users\\paco\\desktop\\kursovi\\prs\\src\\orders.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{B59CA9DC-6147-4EBF-9096-40BC48955610}|Orders.Api\\Orders.Api.csproj|solutionrelative:orders.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -18,7 +29,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,7 +41,46 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AmqpTransportInitiator.cs",
+              "DocumentMoniker": "C:\\Users\\paco\\AppData\\Local\\Temp\\.vsdbgsrc\\75ae471af38c9ebf639f649feb3f9873bcd2372688e77f01b1e1c33ed90f08f6\\AmqpTransportInitiator.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\75ae471af38c9ebf639f649feb3f9873bcd2372688e77f01b1e1c33ed90f08f6\\AmqpTransportInitiator.cs",
+              "ToolTip": "C:\\Users\\paco\\AppData\\Local\\Temp\\.vsdbgsrc\\75ae471af38c9ebf639f649feb3f9873bcd2372688e77f01b1e1c33ed90f08f6\\AmqpTransportInitiator.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\75ae471af38c9ebf639f649feb3f9873bcd2372688e77f01b1e1c33ed90f08f6\\AmqpTransportInitiator.cs [Read Only]",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAwwBwBAAA5AAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T19:24:00.057Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Orders.Worker\\Worker.cs",
+              "RelativeDocumentMoniker": "Orders.Worker\\Worker.cs",
+              "ToolTip": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Orders.Worker\\Worker.cs",
+              "RelativeToolTip": "Orders.Worker\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T19:16:40.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Orders.Worker\\Program.cs",
+              "RelativeDocumentMoniker": "Orders.Worker\\Program.cs",
+              "ToolTip": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Orders.Worker\\Program.cs",
+              "RelativeToolTip": "Orders.Worker\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T19:16:14.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Responses.Api\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Responses.Api\\Properties\\launchSettings.json",
@@ -38,12 +88,11 @@
               "RelativeToolTip": "Responses.Api\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-08T20:16:08.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T20:16:08.224Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\paco\\Desktop\\kursovi\\prs\\src\\Orders.Api\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Orders.Api\\Properties\\launchSettings.json",

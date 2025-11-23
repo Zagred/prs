@@ -55,3 +55,4 @@ C:\Users\paco\Desktop\kursovi\prs\src\Orders.Worker\obj\Debug\net8.0\refint\Orde
 C:\Users\paco\Desktop\kursovi\prs\src\Orders.Worker\obj\Debug\net8.0\Orders.Worker.pdb
 C:\Users\paco\Desktop\kursovi\prs\src\Orders.Worker\obj\Debug\net8.0\Orders.Worker.genruntimeconfig.cache
 C:\Users\paco\Desktop\kursovi\prs\src\Orders.Worker\obj\Debug\net8.0\ref\Orders.Worker.dll
+C:\Users\paco\Desktop\kursovi\prs\src\Orders.Worker\obj\Debug\net8.0\Orders.Worker.sourcelink.json
